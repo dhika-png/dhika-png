@@ -1,4 +1,3 @@
-## Hi there 👋
 ![miku](img/github-header-banner.png)
 
 ##### skills
